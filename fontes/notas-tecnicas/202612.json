@@ -1,0 +1,8161 @@
+{
+ "numero": "12/2026",
+ "data": "25/11/2026",
+ "orgao": "CGSI",
+ "novos": [
+  {
+   "codigo": "0604290098",
+   "portaria": null
+  },
+  {
+   "codigo": "0604290101",
+   "portaria": null
+  },
+  {
+   "codigo": "0604290110",
+   "portaria": null
+  },
+  {
+   "codigo": "0304050377",
+   "portaria": {
+    "numero": "12598",
+    "data": "26/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "codigo": "0605010102",
+   "portaria": {
+    "numero": "12598",
+    "data": "26/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "codigo": "0605010110",
+   "portaria": {
+    "numero": "12598",
+    "data": "26/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "codigo": "0605010129",
+   "portaria": {
+    "numero": "12598",
+    "data": "26/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "codigo": "0605010013",
+   "portaria": {
+    "numero": "12291",
+    "data": "27/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "codigo": "0907010032",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010040",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010059",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010067",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010075",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010083",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010091",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010105",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010113",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010121",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010130",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010148",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010156",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010164",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010172",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010180",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010199",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010202",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010210",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010229",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010237",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010245",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010253",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010261",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010270",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  }
+ ],
+ "revogados": [],
+ "alterados": [
+  {
+   "codigo": "0213010739",
+   "portaria": {
+    "numero": "5446",
+    "data": "26/11/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0605010030",
+   "portaria": {
+    "numero": "12315",
+    "data": "28/10/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "codigo": "0605010080",
+   "portaria": {
+    "numero": "12315",
+    "data": "28/10/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "codigo": "0304050350",
+   "portaria": {
+    "numero": "12291",
+    "data": "27/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "codigo": "0201010020",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0201010194",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0201010232",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0201010267",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0201010348",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0201010372",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0201010526",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0201010542",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0307020088",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0307020096",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0307020100",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0307020118",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0701070056",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010016",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "codigo": "0907010024",
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  }
+ ],
+ "compat_novas": [
+  {
+   "principal": "0304050377",
+   "compativel": "0304020451",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Principal)",
+    "tipo": "Excludente"
+   },
+   "qtd": 0,
+   "portaria": {
+    "numero": "12598",
+    "data": "26/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "principal": "0304050377",
+   "compativel": "0304020460",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Principal)",
+    "tipo": "Excludente"
+   },
+   "qtd": 0,
+   "portaria": {
+    "numero": "12598",
+    "data": "26/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "principal": "0304050377",
+   "compativel": "0304050113",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Principal)",
+    "tipo": "Concomitantes - APACs diferentes para o mesmo paciente"
+   },
+   "qtd": 0,
+   "portaria": {
+    "numero": "12598",
+    "data": "26/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "principal": "0304050377",
+   "compativel": "0304050121",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Principal)",
+    "tipo": "Concomitantes - APACs diferentes para o mesmo paciente"
+   },
+   "qtd": 0,
+   "portaria": {
+    "numero": "12598",
+    "data": "26/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "principal": "0304050377",
+   "compativel": "0605010102",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 62,
+   "portaria": {
+    "numero": "12598",
+    "data": "26/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "principal": "0304050377",
+   "compativel": "0605010110",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 62,
+   "portaria": {
+    "numero": "12598",
+    "data": "26/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "principal": "0304050377",
+   "compativel": "0605010129",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 62,
+   "portaria": {
+    "numero": "12598",
+    "data": "26/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "principal": "0304050350",
+   "compativel": "0605010013",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "12291",
+    "data": "27/11/2026",
+    "orgao": "GM"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0307010031",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0307010120",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0307010031",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0307010120",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0307010031",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0307010120",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0307010031",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0307010120",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0307020061",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0307020100",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0307010120",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0307020096",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0307010120",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0307020096",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0307010120",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0307020096",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0307010120",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0307020096",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307020096",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307020096",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307020096",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307020096",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307020096",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307020096",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0101020090",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0204010160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0204010179",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0204010209",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0204010217",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0204010225",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0206010044",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307020010",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307020029",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307020045",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307020053",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307020088",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307020096",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307020118",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307040089",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307040135",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307040143",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307040151",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0701070056",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0201010020",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0201010194",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0201010232",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0201010267",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0201010348",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0201010372",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0201010526",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0201010542",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0203010035",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0203020030",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0203020049",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0301010315",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010016",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010024",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010032",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 5,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010040",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010059",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 7,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010067",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 5,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307040186",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0307040194",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010075",
+   "compativel": "0701070234",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307040186",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0307040194",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010083",
+   "compativel": "0701070234",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 7,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307040186",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0307040194",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010091",
+   "compativel": "0701070234",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307040186",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0307040194",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010105",
+   "compativel": "0701070234",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 5,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010113",
+   "compativel": "0701070145",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010121",
+   "compativel": "0701070145",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 7,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010130",
+   "compativel": "0701070145",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010148",
+   "compativel": "0701070145",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010156",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 5,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010164",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010172",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 7,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010180",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 5,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307040186",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0307040194",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010199",
+   "compativel": "0701070234",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307040186",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0307040194",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010202",
+   "compativel": "0701070234",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 7,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307040186",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0307040194",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010210",
+   "compativel": "0701070234",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307040186",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0307040194",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010229",
+   "compativel": "0701070234",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 5,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010237",
+   "compativel": "0701070145",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 6,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010245",
+   "compativel": "0701070145",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 7,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 1,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010253",
+   "compativel": "0701070145",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 3,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 8,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307040070",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0307040160",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010261",
+   "compativel": "0701070145",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 4,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010270",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Obrigatória"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  }
+ ],
+ "compat_revogadas": [
+  {
+   "principal": "0907010016",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  },
+  {
+   "principal": "0907010024",
+   "compativel": "0301010048",
+   "registro": {
+    "principal": "APAC (Proc. Principal)",
+    "compativel": "APAC (Proc. Secundário)",
+    "tipo": "Compatível"
+   },
+   "qtd": 2,
+   "portaria": {
+    "numero": "5173",
+    "data": "15/10/2026",
+    "orgao": "SAES"
+   }
+  }
+ ],
+ "competencia": "202612",
+ "arquivo": "nota_tecnica_cgsi_sigtap_2026_12.pdf",
+ "sha256": "720021a5c6cea3c55b1a268a8397de24835e3e61ff7949caafa47551dbe22e14"
+}
