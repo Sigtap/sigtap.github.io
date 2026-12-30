@@ -39,7 +39,8 @@ NOISE = re.compile(r'^(Página \d+ de \d+|NOTA TÉCNICA nº .* - \w+)$')
 
 def pdf_text(path):
     try:
-        return subprocess.run(['pdftotext', '-layout', str(path), '-'], check=True,
+        # -enc UTF-8: no Windows o pdftotext sai em Latin-1 por padrão
+        return subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', str(path), '-'], check=True,
                               capture_output=True, text=True, encoding='utf-8').stdout
     except FileNotFoundError:
         sys.exit('pdftotext não encontrado: instale poppler-utils (Linux) ou poppler (Windows) e tente de novo.')
