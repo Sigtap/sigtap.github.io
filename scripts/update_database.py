@@ -65,4 +65,7 @@ with tempfile.TemporaryDirectory() as folder:
         shutil.rmtree(ROOT/'data')
         shutil.copytree(backup, ROOT/'data')
         raise
+# cdn.json points the page at a CDN copy of a previous publication; once data/ changes it would serve
+# stale data, so it goes. The automatic publisher (sigtap_site.py) writes it back for the new tag.
+(ROOT/'cdn.json').unlink(missing_ok=True)
 print('Base validada e atualizada localmente. Revise data/validation.json antes de enviar ao GitHub. Backup em data-backup/.')

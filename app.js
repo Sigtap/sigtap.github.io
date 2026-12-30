@@ -346,10 +346,46 @@ function cleanDescription(raw) {
 // 4. Data loading
 // ---------------------------------------------------------------------------
 
-async function fetchJSON(path) {
+// Data source. scripts/update_database.py removes cdn.json (outside data/) whenever it replaces the data;
+// the automatic publisher writes it back with the git tag of that publication. With cdn.json, the data
+// come from jsDelivr at that tag, without waiting for the GitHub Pages build. Without cdn.json, or if the
+// CDN fails, everything comes from the site itself (./), as before. <html data-fonte-dados> tells which.
+const CDN_POINTER = 'https://raw.githubusercontent.com/Sigtap/sigtap.github.io/main/cdn.json';
+let siteBase = './';
+const siteBaseReady = (async () => {
+  try {
+    const response = await fetch(CDN_POINTER, { cache: 'no-cache' });
+    if (response.ok) {
+      const { tag } = await response.json();
+      if (/^[A-Za-z0-9._-]+$/.test(tag || '')) {
+        const base = `https://cdn.jsdelivr.net/gh/Sigtap/sigtap.github.io@${tag}/`;
+        if ((await fetch(`${base}data/index.json`, { method: 'HEAD' })).ok) siteBase = base;
+      }
+    }
+  } catch (error) { /* stay on the site's own files */ }
+  document.documentElement.dataset.fonteDados = siteBase === './' ? 'pages' : 'cdn';
+  return siteBase;
+})();
+
+/** Path on the current data source (CDN or the site itself) for a site-relative path like ./data/x.json. */
+const sitePath = (path) => siteBase + path.replace(/^\.\//, '');
+
+async function fetchFrom(path) {
   const response = await fetch(path);
   if (!response.ok) throw new Error(`Falha ao carregar ${path} (${response.status})`);
   return response.json();
+}
+
+async function fetchJSON(path) {
+  await siteBaseReady;
+  if (siteBase !== './' && path.startsWith('./')) {
+    try {
+      return await fetchFrom(sitePath(path));
+    } catch (error) {
+      console.warn(`CDN indisponível para ${path}; usando o arquivo do próprio site.`, error);
+    }
+  }
+  return fetchFrom(path);
 }
 
 /** Fetch a file once and share the promise; retry on the next call after a failure. */
@@ -2723,8 +2759,8 @@ function renderNews() {
     ? `<div class="news-note">
         <div><strong>Nota Técnica ${esc(d.nota.orgao)} nº ${esc(d.nota.numero)} de ${esc(d.nota.data)}</strong>
           <span>Documento oficial que acompanha a competência e informa as portarias.</span></div>
-        <a class="report-back" href="./${esc(d.nota.caminho)}" target="_blank" rel="noopener">${icon('file')}<span>Abrir nota técnica (PDF)</span></a>
-        <a class="report-back" href="./data/novidades/${esc(d.competencia)}.pdf" target="_blank" rel="noopener">${icon('report')}<span>Relatório das mudanças (PDF)</span></a>
+        <a class="report-back" href="${esc(sitePath(`./${d.nota.caminho}`))}" target="_blank" rel="noopener">${icon('file')}<span>Abrir nota técnica (PDF)</span></a>
+        <a class="report-back" href="${esc(sitePath(`./data/novidades/${d.competencia}.pdf`))}" target="_blank" rel="noopener">${icon('report')}<span>Relatório das mudanças (PDF)</span></a>
         <span class="news-check ${divergences ? 'warn' : 'ok'}">${divergences ? `${plural(divergences, 'divergência', 'divergências')} entre nota e base` : 'Nota e base conferem'}</span>
       </div>`
     : '<div class="news-note"><span>Sem nota técnica cadastrada para esta competência: as mudanças vêm só da comparação entre as bases.</span></div>';

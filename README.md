@@ -37,6 +37,10 @@ Use uma base SIGTAP nativa com uma única competência e estrutura compatível c
 4. Revise `data/validation.json`, teste a interface com `python -m http.server 8000` e execute `node scripts/test-relations.cjs` se tiver Node instalado.
 5. Envie as mudanças em `data/` ao GitHub. O Pages publica a branch `main`, pasta raiz.
 
-O arquivo DuckDB não precisa ser publicado; somente o catálogo exportado. A interface pública ainda não oferece upload administrativo nem atualização automática agendada. A competência exibida acompanha os dados exportados.
+O arquivo DuckDB não precisa ser publicado; somente o catálogo exportado. A competência exibida acompanha os dados exportados.
+
+## Atualização automática e dados pela CDN
+
+No computador do faturamento, a tarefa agendada `sigtap_atualizar` (Desktop\Python) baixa cada competência nova ou republicada do FTP do DATASUS e chama `sigtap_site.py`, que roda o fluxo acima, testa e envia à `main`. Junto, ele grava `cdn.json` na raiz (fora de `data/`, que segue determinístico) com uma etiqueta git (`dados-AAAAMM-…`) da publicação. A página lê esse ponteiro em `raw.githubusercontent.com` e carrega os dados do jsDelivr nessa etiqueta, sem esperar o build do GitHub Pages. Sem `cdn.json`, ou se a CDN falhar, os dados vêm do próprio site, como antes; `<html data-fonte-dados>` mostra qual valeu (`cdn` ou `pages`). O `update_database.py` apaga `cdn.json` sempre que troca os dados, para que uma atualização feita por outro caminho nunca fique atrás de um ponteiro antigo. Mudanças de layout (`app.js`, `style.css`, `page.html`) continuam dependendo do build do Pages.
 
 O gerador pode ser usado futuramente em GitHub Actions: `python scripts/export_web.py base.duckdb --output staging/data`, seguido de `python scripts/build-relations.py --data staging/data` e `python scripts/export_ficha.py --db base.duckdb --data staging/data`. Revise e publique os arquivos somente após sucesso das validações.
